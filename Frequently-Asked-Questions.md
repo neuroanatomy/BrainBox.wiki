@@ -5,8 +5,9 @@
 * How do I host and include files from the Open Science Framework?
 * How do I host and include files from FigShare?
 * [How do I include files from Google Drive?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions/_edit#how-do-i-include-files-from-google-drive)
-* How do I include files from DropBox?
+* [How do I include files from Dropbox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions/_edit#how-do-i-include-files-from-dropbox)
 * How do I include files from IPFS?
+* What happens if I move or remove my files from G-Drive, Dropbox and other services where this operation is possible?
 
 
 ## How do I host files so that they are accessible through BrainBox?
@@ -25,4 +26,11 @@ Once you uploaded your file into a G-Drive folder, you can
     * replace `file/d/` by `uc?id=` and delete `/view?usp=sharing` at the end of the url  
 * You can check that if you paste your url in a private window, the file should be downloaded to your computer – then it means it should work in BrainBox :)
 
+## How do I include files from Dropbox?
+Once you uploaded your file to Dropbox, you can  
+* get the share link, and you will need to modify it like this:   
+    * replace `www` by `dl` and 
+    * delete everything after `nii.gz`
+* You can check that if you paste your url in a private window, you should be able to download the file – this means it should work in BrainBox :)
+* Please be aware that if you later remove this file or change its location and its url, you and your collaborators will lose access to the annotations. This is because in BrainBox, annotations are linked to specific URLs.  
 
