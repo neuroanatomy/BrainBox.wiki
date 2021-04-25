@@ -8,7 +8,7 @@
 * [How do I include files from Google Drive?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions#how-do-i-include-files-from-google-drive)
 * [How do I include files from Dropbox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions#how-do-i-include-files-from-dropbox)
 * How do I include files from IPFS?
-* What happens if I move or remove my files from G-Drive, Dropbox and other services where this operation is possible?
+* [What happens if I move or remove my files from G-Drive, Dropbox and other services where this operation is possible?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions#what-happens-if-i-move-or-remove-my-files-from-g-drive-dropbox-and-other-services-where-this-operation-is-possible)
 
 
 ## How do I host files so that they are accessible through BrainBox?
@@ -40,3 +40,5 @@ Once you uploaded your file to Dropbox, you can
 * Please be aware that if you later remove this file or change its location and its url, you and your collaborators will lose access to the annotations. This is because in BrainBox, annotations are linked to specific URLs.  
 
 ## What happens if I move or remove my files from G-Drive, Dropbox and other services where this operation is possible?
+Please be aware that if you include files into BrainBox, and later remove this file or change its location and its url, you and your collaborators will lose access to the annotations. This is because in BrainBox, annotations are linked to specific URLs. So including the file again from a new location may not bring the annotations back if the link has changed.  
+If you really need to move files, please download all annotations before that (via BrainBox API using a python script, or using the download button for single file), then move your files, and in case the links changed, upload all annotations so that they will be associated with the new URLs.
