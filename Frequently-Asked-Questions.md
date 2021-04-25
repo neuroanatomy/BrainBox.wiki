@@ -15,7 +15,7 @@
 Use Zenodo, the Open Science Framework or FigShare. That way your files will have a stable URL and a DOI. People contributing to your project will not risk loosing their work, which would happen if you hosted your files on your Dropbox and then you removed them. In that case, the URL link used by BrainBox would be pointing to a file that doesn't exist anymore.
 
 ## How do I make sure that my files are visible in BrainBox?
-You open a private browser window, paste the url to your file, and if your file downloads automatically, it means it will be visible in BrainBox. In case you need to click any confirmation, it won't work (for example, when files on G-Drive are >30MB).
+You open a private browser window, paste the url to your file, and if your file downloads automatically, it means it will be visible in BrainBox. In case you need to click any confirmation, it won't work (for example, when files on G-Drive are >30MB). For testing a single link, you can always just paste it into [BrainBox's landing page](https://brainbox.pasteur.fr) and click `Go`.
 
 ## How do I host and include files from Zenodo?
 Your MRI files need to be hosted there as single files so that each of them has its unique URL. The repository needs to be public for BrainBox to see it. You can then copy the link address of the file and use it directly as it comes, no modification needed. For obtaining links to many files, use Zenodo's API.
