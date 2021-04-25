@@ -1,6 +1,6 @@
 # Welcome to the BrainBox Frequently Asked Questions
 
-* [How do I host files so that they are accessible through BrainBox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions/_edit#how-do-i-host-files-so-that-they-are-accessible-through-brainbox)
+* [How do I host files so that they are accessible through BrainBox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions#how-do-i-host-files-so-that-they-are-accessible-through-brainbox)
 * [How do I make sure that my files are visible in BrainBox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions/_edit#how-do-i-make-sure-that-my-files-are-visible-in-brainbox)
 * How do I host and include files from Zenodo?
 * How do I host and include files from the Open Science Framework?
