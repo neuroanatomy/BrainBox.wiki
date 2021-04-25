@@ -5,7 +5,7 @@
 * [How do I host and include files from Zenodo?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions#how-do-i-host-and-include-files-from-zenodo)
 * How do I host and include files from the Open Science Framework?
 * How do I host and include files from FigShare?
-* [How do I include files from Google Drive?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions/_edit#how-do-i-include-files-from-google-drive)
+* [How do I include files from Google Drive?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions#how-do-i-include-files-from-google-drive)
 * [How do I include files from Dropbox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions/_edit#how-do-i-include-files-from-dropbox)
 * How do I include files from IPFS?
 * What happens if I move or remove my files from G-Drive, Dropbox and other services where this operation is possible?
