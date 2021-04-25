@@ -15,4 +15,13 @@ Use Zenodo, the Open Science Framework or FigShare. That way your files will hav
 ## How do I host and include files from Zenodo?
 
 ## How do I include files from Google Drive?
-Like this: chin!
+Once you uploaded your file into a G-Drive folder, you can 
+
+* get the share link. 
+    * Make sure that "anyone with this link can view" the file. 
+    * Please beware to not remove this file or change its location and its url.
+* the file needs to be smaller than 30MB, otherwise google will block the download
+* the link obtained from g-drive needs to be modified like this:   
+    * replace "file/d/" by "uc?id=" and delete "/view?usp=sharing" at the end of the url  
+* You can check that if you paste your url in a private window, the file should be downloaded to your computer – then it means it should work in BrainBox :)
+    
