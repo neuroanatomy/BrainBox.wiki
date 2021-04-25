@@ -19,9 +19,10 @@ Once you uploaded your file into a G-Drive folder, you can
 
 * get the share link. 
     * Make sure that "anyone with this link can view" the file. 
-    * Please beware to not remove this file or change its location and its url.
+    * Please be aware that if you later remove this file or change its location and its url, you and your collaborators will lose access to the annotations. This is because in BrainBox, annotations are linked to specific URLs.  
 * the file needs to be smaller than 30MB, otherwise google will block the download
 * the link obtained from g-drive needs to be modified like this:   
     * replace `file/d/` by `uc?id=` and delete `/view?usp=sharing` at the end of the url  
 * You can check that if you paste your url in a private window, the file should be downloaded to your computer – then it means it should work in BrainBox :)
-    
+
+
