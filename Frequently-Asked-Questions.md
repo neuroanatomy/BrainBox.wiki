@@ -39,3 +39,4 @@ Once you uploaded your file to Dropbox, you can
 * You can check that if you paste your url in a private window, you should be able to download the file – this means it should work in BrainBox :)
 * Please be aware that if you later remove this file or change its location and its url, you and your collaborators will lose access to the annotations. This is because in BrainBox, annotations are linked to specific URLs.  
 
+## What happens if I move or remove my files from G-Drive, Dropbox and other services where this operation is possible?
