@@ -1,7 +1,7 @@
 # Welcome to the BrainBox Frequently Asked Questions
 
 * [How do I host files so that they are accessible through BrainBox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions/_edit#how-do-i-host-files-so-that-they-are-accessible-through-brainbox)
-* How do I make sure that my files are visible in BrainBox?
+* [How do I make sure that my files are visible in BrainBox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions/_edit#how-do-i-make-sure-that-my-files-are-visible-in-brainbox)
 * How do I host and include files from Zenodo?
 * How do I host and include files from the Open Science Framework?
 * How do I host and include files from FigShare?
@@ -13,6 +13,9 @@
 
 ## How do I host files so that they are accessible through BrainBox?
 Use Zenodo, the Open Science Framework or FigShare. That way your files will have a stable URL and a DOI. People contributing to your project will not risk loosing their work, which would happen if you hosted your files on your Dropbox and then you removed them. In that case, the URL link used by BrainBox would be pointing to a file that doesn't exist anymore.
+
+## How do I make sure that my files are visible in BrainBox?
+You open a private browser window, paste the url to your file, and if your file downloads automatically, it means it will be visible in BrainBox. In case you need to click any confirmation, it won't work (for example, when files on G-Drive are >30MB).
 
 ## How do I host and include files from Zenodo?
 
