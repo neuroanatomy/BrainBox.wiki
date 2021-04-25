@@ -2,7 +2,7 @@
 
 * [How do I host files so that they are accessible through BrainBox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions#how-do-i-host-files-so-that-they-are-accessible-through-brainbox)
 * [How do I make sure that my files are visible in BrainBox?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions#how-do-i-make-sure-that-my-files-are-visible-in-brainbox)
-* How do I host and include files from Zenodo?
+* [How do I host and include files from Zenodo?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions#how-do-i-host-and-include-files-from-zenodo)
 * How do I host and include files from the Open Science Framework?
 * How do I host and include files from FigShare?
 * [How do I include files from Google Drive?](https://github.com/neuroanatomy/BrainBox/wiki/Frequently-Asked-Questions/_edit#how-do-i-include-files-from-google-drive)
@@ -18,6 +18,7 @@ Use Zenodo, the Open Science Framework or FigShare. That way your files will hav
 You open a private browser window, paste the url to your file, and if your file downloads automatically, it means it will be visible in BrainBox. In case you need to click any confirmation, it won't work (for example, when files on G-Drive are >30MB).
 
 ## How do I host and include files from Zenodo?
+Your MRI files need to be hosted there as single files so that each of them has its unique URL. The repository needs to be public for BrainBox to see it. You can then copy the link address of the file and use it directly as it comes, no modification needed. For obtaining links to many files, use Zenodo's API.
 
 ## How do I include files from Google Drive?
 Once you uploaded your file into a G-Drive folder, you can 
